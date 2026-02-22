@@ -1,0 +1,19 @@
+# Bazel outputs
+bazel-*
+bazel-bin/
+bazel-out/
+bazel-testlogs/
+bazel-simulation/
+
+# Build artifacts
+*.o
+*.so
+*.a
+*.log
+
+# Editor
+.vscode/
+*.swp
+
+# System
+.DS_Store
